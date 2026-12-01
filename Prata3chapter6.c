@@ -8,7 +8,7 @@ int main (void)
     char lets[26] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
     for (row = 0; row < ROWS; row++)
     {
-        for (ch = lets[5]; ch >= lets[0]; ch--)
+        for (ch = (lets[5] + row); ch >= lets[0]; ch--)
             printf("%c", ch);
         printf("\n");
     }
